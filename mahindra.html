@@ -1,0 +1,1573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mahindra Blossom - Home of Positive Energy</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-red: #ed1c24;
+            --dark-bg: #1a1a1a;
+            --text-dark: #2c2c2c;
+            --text-light: #666;
+            --white: #ffffff;
+            --cream: #faf8f5;
+            --pink-accent: #d4315a;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            color: var(--text-dark);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* Header */
+        .header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: rgba(18, 17, 17, 0.98);
+            backdrop-filter: blur(10px);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 1.2rem;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .logo span:first-child {
+            color: var(--primary-red);
+        }
+
+        .logo span:last-child {
+            color: var(--text-dark);
+        }
+
+        .contact-btn {
+            background: var(--primary-red);
+            color: white;
+            border: none;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            text-decoration: none;
+        }
+
+        .contact-btn:hover {
+            background: #c91820;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 30px rgba(237, 28, 36, 0.3);
+        }
+
+        /* Hero Section */
+        .hero {
+            min-height: 100vh;
+            max-height: 100vh;
+            background: url("images/Frame 45.png");
+            background-position: center, center, center;
+              background-repeat: no-repeat;
+             background-size:cover;
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding: 80px 0 0 0;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg width="2000" height="2000" xmlns="http://www.w3.org/2000/svg"><rect fill="none" width="2000" height="2000"/><g fill="%23ffffff" opacity="0.02"><circle cx="200" cy="200" r="100"/><circle cx="800" cy="500" r="150"/><circle cx="1400" cy="800" r="120"/></g></svg>');
+            opacity: 0.3;
+        }
+
+        .hero-content {
+            padding: 2rem 5%;
+            width: 100%;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 3rem;
+            align-items: center;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero-text h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: clamp(2.5rem, 5vw, 3.5rem);
+            line-height: 1;
+            margin-bottom: 1rem;
+            color: white;
+        }
+
+        .hero-text h1 .brand-name {
+            color: var(--primary-red);
+            
+        }
+
+        .hero-tagline {
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.8);
+            margin-bottom: 1rem;
+            font-weight: 300;
+        }
+
+        .blossom-divider {
+            width: 150px;
+            height: 30px;
+            background: url('data:image/svg+xml,<svg width="200" height="40" xmlns="http://www.w3.org/2000/svg"><g fill="%23ed1c24"><circle cx="100" cy="15" r="8"/><circle cx="80" cy="20" r="6"/><circle cx="120" cy="20" r="6"/><circle cx="70" cy="28" r="4"/><circle cx="130" cy="28" r="4"/></g></svg>') center no-repeat;
+            background-size: contain;
+            margin: 1rem 0;
+        }
+
+        .hero-info {
+            color: white;
+            margin: 1rem 0 0 0;
+        }
+
+        .hero-info p {
+            font-size: 1rem;
+            margin-bottom: 0.8rem;
+            line-height: 1.5;
+        }
+
+        .price-tag {
+            font-size: 2rem;
+            font-weight: 700;
+            color: white;
+            margin: 1rem 0;
+            padding: 0.8rem 1rem;
+            background: rgba(237, 28, 36, 0.2);
+            border-left: 4px solid var(--primary-red);
+            display: inline-block;
+        }
+
+        .price-tag span {
+            font-size: 0.9rem;
+            font-weight: 400;
+            opacity: 0.9;
+        }
+
+        .features-list {
+            list-style: none;
+            margin: 1rem 0 0 0;
+        }
+
+        .features-list li {
+            padding: 0.5rem 0;
+            display: flex;
+            align-items: center;
+            gap: 0.8rem;
+            font-size: 0.95rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .features-list li::before {
+            content: '🌸';
+            font-size: 1.2rem;
+        }
+
+        .hero-image {
+            position: relative;
+            height: 500px;
+        }
+
+        .door-container {
+            position: absolute;
+            right: 0;
+            top: 50%;
+            transform: translateY(-50%);
+            width: 400px;
+            height: 500px;
+            background: radial-gradient(ellipse at center, rgba(255,255,255,0.20), transparent);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .door-image {
+            width: 1100px;
+            height: 580px;
+            background: url('images/Frame 1707335183.png');
+            border-radius: 180px 180px 20px 20px;
+            box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+            position: relative;
+            overflow: hidden;
+        }
+
+        
+        /* Fixed Bottom Bar */
+        .bottom-bar {
+            position: fixed;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: white;
+            box-shadow: 0 -5px 30px rgba(0,0,0,0.1);
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            z-index: 999;
+        }
+
+        .bottom-btn {
+            padding: 1.2rem 2rem;
+            border: none;
+            font-size: 1rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .bottom-btn:first-child {
+            background: var(--primary-red);
+            color: white;
+        }
+
+        .bottom-btn:first-child:hover {
+            background: #c91820;
+        }
+
+        .bottom-btn:nth-child(2) {
+            background: white;
+            color: var(--text-dark);
+            border-left: 1px solid #eee;
+            border-right: 1px solid #eee;
+        }
+
+        .bottom-btn:last-child {
+            background: var(--primary-red);
+            color: white;
+        }
+
+        .bottom-btn:last-child:hover {
+            background: #c91820;
+            height: 100px;
+        }
+
+        /* Section Styles */
+        section {
+            padding: 6rem 5%;
+            margin-bottom: 100px;
+        }
+
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 20PX;
+
+            text-align: center;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .section-title .highlight {
+            color: var(--primary-red);
+        }
+
+        .section-subtitle {
+            text-align: center;
+            font-size: 1rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            color: var(--text-light);
+            margin-bottom: 3rem;
+            font-weight: 300;
+        }
+
+        /* About Section */
+      
+        .about.section {
+  position: relative;
+}
+
+.about.section::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("images/Frame\ 39.png") center/cover no-repeat;
+  opacity: 0.1;   /* very light */
+  z-index: -1;
+}
+
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+            max-width: 1400px;
+            margin: 0 auto;
+            
+        }
+
+        .about-text {
+            padding: 2rem;
+        }
+
+        .about-text p {
+            margin-bottom: 1.5rem;
+            font-size: 1.05rem;
+            line-height: 1.8;
+            color: var(--text-dark);
+        }
+
+        .about-text strong {
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .about-text em {
+            font-style: italic;
+            color: var(--text-light);
+            display: block;
+            margin-top: 2rem;
+            font-size: 1.1rem;
+        }
+
+        .about-image {
+            height: 500px;
+            border-radius: 20px;
+            overflow: hidden;
+            
+            background: url('images/Property\ 1=Frame\ 23.png');
+            background-repeat: no-repeat;
+            position: relative;
+        }
+
+        .about-image::before {
+            content: '';
+            position: absolute;
+            inset: 20px;
+            background: url('') center/cover;
+            border-radius: 10px;
+        }
+
+        /* Features Section */
+        .features-section {
+            background: white;
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--primary-red);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(237, 28, 36, 0.15);
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        .feature-card p {
+            color: var(--text-light);
+            line-height: 1.8;
+            font-size: 0.95rem;
+        }
+
+        .feature-icon {
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+
+        /* Pricing Section */
+        .pricing-section {
+            background: var(--primary-red);
+            color: white;
+            text-align: center;
+        }
+
+        .pricing-section .section-title,
+        .pricing-section .section-subtitle {
+            color: white;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            background: white;
+            color: var(--text-dark);
+            padding: 3rem 2rem;
+            border-radius: 20px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .pricing-card.sold-out {
+            opacity: 0.7;
+            position: relative;
+        }
+
+        .sold-out-stamp {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-15deg);
+            background: var(--primary-red);
+            color: white;
+            padding: 1.5rem 3rem;
+            font-size: 2rem;
+            font-weight: 900;
+            border: 5px solid var(--primary-red);
+            border-radius: 10px;
+            letter-spacing: 3px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .pricing-card:not(.sold-out):hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+        }
+
+        .bhk-label {
+            font-size: 2.5rem;
+            font-weight: 700;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+        }
+
+        .area-info {
+            font-size: 1.1rem;
+            color: var(--text-light);
+            margin-bottom: 1.5rem;
+        }
+
+        .price-info {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--primary-red);
+            margin-bottom: 2rem;
+        }
+
+        .price-info span {
+            font-size: 1rem;
+            font-weight: 400;
+            color: var(--text-light);
+        }
+
+        .get-quote-btn {
+            background: var(--text-dark);
+            color: white;
+            border: 2px solid var(--text-dark);
+            padding: 1rem 3rem;
+            border-radius: 50px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            font-size: 1rem;
+        }
+
+        .get-quote-btn:hover {
+            background: transparent;
+            color: var(--text-dark);
+        }
+
+        /* Amenities Section */
+        .amenities-section {
+            background: var(--cream);
+        }
+
+        .amenities-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .amenity-card {
+            position: relative;
+            height: 300px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .amenity-card:hover {
+            transform: scale(1.05);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+        }
+
+        .amenity-card::before {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to top, rgba(0,0,0,0.7), transparent);
+            z-index: 1;
+        }
+
+        .amenity-title {
+            position: absolute;
+            bottom: 1.5rem;
+            left: 1.5rem;
+            right: 1.5rem;
+            color: white;
+            font-size: 1.5rem;
+            font-weight: 600;
+            z-index: 2;
+            text-align: center;
+        }
+
+        /* Gallery Section */
+        .gallery-section {
+            background: white;
+        }
+
+        .gallery-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .gallery-item {
+            position: relative;
+            height: 250px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .gallery-item:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+        }
+
+        /* Specifications Section */
+        .specs-section {
+            background: white;
+        }
+
+        .specs-grid {
+             display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+
+        .spec-card {
+            background: white;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 25px rgba(0,0,0,0.08);
+            transition: all 0.3s ease;
+        }
+
+        .spec-card:hover {
+            transform: scale(1.02);
+            box-shadow: 0 10px 35px rgba(0,0,0,0.12);
+        }
+
+        .spec-image {
+            
+            position: relative;
+            height: 300px;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        
+        }
+
+
+        .spec-content {
+            padding: 2rem;
+        }
+
+        .spec-content h3 {
+            font-size: 1.2rem;
+            margin-bottom: 1rem;
+            color: var(--text-dark);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+       
+
+        .spec-list li {
+            padding: 0.5rem 0;
+            display: flex;
+            
+            gap: 0.8rem;
+            color: var(--text-light);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+
+        .spec-list li::before {
+            content: '🌸';
+            font-size: 0.9rem;
+            flex-shrink: 0;
+        }
+
+        /* Location Section */
+        .location-section {
+            background: var(--cream);
+        }
+
+        .location-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            max-width: 1400px;
+            margin: 0 auto;
+            align-items: center;
+        }
+
+        .location-features {
+            list-style: none;
+        }
+
+        .location-features li {
+            padding: 1rem 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            font-size: 1.05rem;
+            color: var(--text-dark);
+            border-bottom: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .location-features li:last-child {
+            border-bottom: none;
+        }
+
+        .location-features li::before {
+            content: '🌸';
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .location-map {
+            height: 350px;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.1);
+            background:url('images/Rectangle\ 864.png');
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            color: var(--text-dark);
+            font-weight: 600;
+        }
+
+        /* Virtual Tour Section */
+        .virtual-tour-section {
+            background: white;
+            text-align: center;
+        }
+
+        .virtual-tour-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            height: 600px;
+            border-radius: 20px;
+           
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            background: url('images/Frame\ 45.png');
+             background-repeat: no-repeat;
+             background-size: cover;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .play-button {
+            width: 100px;
+            height: 100px;
+            background: var(--primary-red);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            z-index: 2;
+        }
+
+        .play-button:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 30px rgba(237, 28, 36, 0.5);
+        }
+
+        .play-button::before {
+            content: '';
+            width: 0;
+            height: 0;
+            border-style: solid;
+            border-width: 15px 0 15px 25px;
+            border-color: transparent transparent transparent white;
+            margin-left: 5px;
+        }
+
+        .tour-text {
+            position: absolute;
+            bottom: 3rem;
+            left: 0;
+            right: 0;
+            color: white;
+            font-size: 2rem;
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            z-index: 1;
+        }
+
+        /* Floor Plans Section */
+        .floorplans-section {
+            background: var(--primary-red);
+            padding: 6rem 5% 10rem 5%;
+        }
+
+        .floorplans-section .section-title,
+        .floorplans-section .section-subtitle {
+            color: white;
+        }
+
+        .floorplans-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .floorplan-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .floorplan-card.sold-out::before {
+            content: 'SOLD OUT';
+            position: absolute;
+            top: 100%;
+            left: 50%;
+            transform: translate(-50%, -50%) rotate(-15deg);
+            background: var(--primary-red);
+            color: white;
+            padding: 1rem 2rem;
+            font-size: 1.5rem;
+            font-weight: 900;
+            border: 4px solid var(--primary-red);
+            border-radius: 10px;
+            letter-spacing: 2px;
+            z-index: 10;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+        }
+
+        .floorplan-card:not(.sold-out):hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+        }
+
+        .floorplan-image {
+            height: 250px;
+            background: linear-gradient(135deg, #f5f5f5, #e0e0e0);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .bhk-tag {
+            position: absolute;
+            top: 1rem;
+            left: 1rem;
+            background: white;
+            padding: 0.5rem 1.5rem;
+            border-radius: 50px;
+            font-weight: 600;
+            color: var(--text-dark);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .view-plan-btn {
+            width: 100%;
+            padding: 1.2rem;
+            background: transparent;
+            border: 2px solid var(--text-dark);
+            color: var(--text-dark);
+            font-weight: 600;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .view-plan-btn:hover {
+            background: var(--text-dark);
+            color: white;
+        }
+
+        /* WhatsApp Float Button */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 120px;
+            right: 2rem;
+            width: 60px;
+            height: 60px;
+            background: #25D366;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.4);
+            cursor: pointer;
+            z-index: 998;
+            transition: all 0.3s ease;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 8px 30px rgba(37, 211, 102, 0.6);
+        }
+
+        .whatsapp-float::before {
+            content: '💬';
+            font-size: 2rem;
+        }
+
+        /* Scroll to Top Button */
+        .scroll-top {
+            position: fixed;
+            bottom: 120px;
+            right: 6rem;
+            width: 50px;
+            height: 50px;
+            background: var(--text-dark);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            z-index: 998;
+            transition: all 0.3s ease;
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .scroll-top.visible {
+            opacity: 1;
+            pointer-events: all;
+        }
+
+        .scroll-top:hover {
+            background: var(--primary-red);
+            transform: translateY(-5px);
+        }
+
+        .scroll-top::before {
+            content: '↑';
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 968px) {
+            .header {
+                padding: 1rem 3%;
+            }
+
+            .hero-content {
+                grid-template-columns: 1fr;
+                padding: 0 3%;
+                gap: 2rem;
+            }
+
+            .door-container {
+                position: relative;
+                width: 100%;
+                height: 400px;
+                transform: none;
+            }
+
+            .door-image {
+                width: 250px;
+                height: 400px;
+            }
+
+            .about-content,
+            .location-content {
+                grid-template-columns: 1fr;
+                gap: 2rem;
+            }
+
+            .pricing-grid,
+            .amenities-grid,
+            .gallery-grid,
+            .specs-grid,
+            .floorplans-grid {
+                grid-template-columns: 1fr;
+            }
+
+            section {
+                padding: 4rem 3%;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+
+            .bottom-bar {
+                grid-template-columns: 1fr;
+            }
+
+            .bottom-btn {
+                border: none !important;
+                border-top: 1px solid #eee !important;
+            }
+
+            .whatsapp-float {
+                bottom: 200px;
+                right: 1rem;
+            }
+
+            .scroll-top {
+                right: 4rem;
+                bottom: 200px;
+            }
+        }
+
+        @media (max-width: 640px) {
+            .hero-text h1 {
+                font-size: 2rem;
+            }
+
+            .price-tag {
+                font-size: 1.8rem;
+            }
+
+            .contact-btn {
+                padding: 0.6rem 1.5rem;
+                font-size: 0.9rem;
+            }
+
+            .logo {
+                font-size: 1rem;
+            }
+
+            .features-list li {
+                font-size: 0.95rem;
+            }
+
+            .amenity-title {
+                font-size: 1.2rem;
+            }
+
+            .bhk-label {
+                font-size: 2rem;
+            }
+
+            .price-info {
+                font-size: 1.5rem;
+            }
+
+            .virtual-tour-container {
+                height: 400px;
+            }
+
+            .tour-text {
+                font-size: 1.5rem;
+            }
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .fade-in {
+            animation: fadeInUp 0.6s ease-out;
+        }
+
+        /* Image placeholders - Enhanced with realistic representations */
+        .amenity-card:nth-child(1) {
+            background: url('images/Property\ 1=kitchen.png');
+        }
+
+        .amenity-card:nth-child(2) {
+            background: url('images/Property\ 1=garden.png');
+        }
+
+        .amenity-card:nth-child(3) {
+            background: url('images/Property\ 1=gym.png');
+        }
+
+        .amenity-card:nth-child(4) {
+            background: url('images/Property\ 1=net.png');
+        }
+         .amenity-card:nth-child(5) {
+            background: url('images/Property\ 1=pool.png');
+        }
+         .amenity-card:nth-child(6) {
+            background: url('images/Property\ 1=grass.png');
+        }
+          .amenity-card:nth-child(7) {
+            background: url('images/Property\ 1=hall.png');
+
+        }
+          .amenity-card:nth-child(8) {
+            background: url('images/Property\ 1=balcony.png');
+        }
+          .amenity-card:nth-child(9) {
+            background: url('images/Property\ 1=jog.png');
+        }
+        
+
+        .gallery-item:nth-child(1) {
+            background: url('images/Property\ 1=hall.png');
+        }
+
+        .gallery-item:nth-child(2) {
+             background: url('images/Property\ 1=garden.png');
+        }
+
+        .gallery-item:nth-child(3) {
+           background: url('images/Property\ 1=balcony.png');
+        }
+
+        .gallery-item:nth-child(4) {
+           background: url('images/Property\ 1=kitchen.png');
+        }
+         .gallery-item:nth-child(4) {
+           background: url('images/Property\ 1=gym.png');
+        }
+         .gallery-item:nth-child(5) {
+           background: url('images/Property\ 1=court.png');
+        }
+         .gallery-item:nth-child(6) {
+           background: url('images/Property\ 1=jog.png');
+        }
+         .gallery-item:nth-child(7) {
+           background: url('images/Property\ 1=net.png');
+        }
+         .gallery-item:nth-child(8) {
+           background: url('images/Property\ 1=bed 1.png');
+        }
+         .gallery-item:nth-child(9) {
+           background: url('images/Property\ 1=balcony.png');
+        }
+         .gallery-item:nth-child(10) {
+           background: url('images/Property\ 1=court.png');
+        }
+          .gallery-item:nth-child(11) {
+           background: url('images/Property\ 1=grass.png');
+        }
+          .gallery-item:nth-child(12) {
+           background: url('images/Property\ 1=pool.png');
+        }
+        
+
+
+
+        .spec-image:nth-child(1) {
+            background: url('images/Property\ 1=balcony.png');
+           
+        }
+
+        .spec-image:nth-child(2) {
+            background: url('images/Property\ 1=Frame 41.png');
+        }
+
+        .spec-image:nth-child(3) {
+             background: url('images/Property\ 1=kitchen.png');
+        }
+
+        .spec-image:nth-child(4) {
+             background: url('images/Property\ 1=gym.png');
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <span>mahindra</span> <span>LIFESPACES</span>
+        </div>
+        <a href="tel:+919901717339" class="contact-btn">
+            📞 +91 9901717339
+        </a>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-text fade-in">
+                <h1>
+                    <span class="brand-name">Mahindra</span> Blossom
+                </h1>
+                <p class="hero-tagline">HOME OF POSITIVE ENERGY</p>
+                <div class="blossom-divider"></div>
+                
+                <div class="hero-info">
+                    <p><strong>2, 3 & 4BHK premium homes in</strong><br>Hopefarm Jn., Whitefield,</p>
+                    
+                    <div class="price-tag">
+                        ₹1.88cr <span>Onwards</span>
+                    </div>
+                    
+                    <ul class="features-list">
+                        <li>8 Acres | 1 Towers | 6 Wings | 733 Units</li>
+                        <li>Make it yours at just 7.5% down payment</li>
+                        <li>Abutting Hopefarm metro station</li>
+                        <li>IGBC Gold rated green home</li>
+                        <li>75+ Years of Mahindra Trust</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="door-container">
+                    <div class="door-image"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section">
+        <h2 class="section-title">
+            <span class="highlight">About</span> Mahindra Blossom
+        </h2>
+        <p class="section-subtitle">PREMIUM APARTMENTS IN WHITEFIELD, BENGALURU</p>
+        <div class="blossom-divider" style="margin: 0 auto 3rem;"></div>
+        
+        <div class="about-content">
+            <div class="about-text">
+                <p><strong>Mahindra Blossom</strong> is a thoughtfully designed <strong>premium residential apartment project in Whitefield, Bangalore,</strong> developed by <strong>Mahindra Lifespaces,</strong> part of the trusted Mahindra Group. Known for quality construction, transparency, and sustainable development, Mahindra Lifespaces has delivered landmark residential communities across India.</p>
+                
+                <p>Strategically located <strong>near Hope Farm Junction, Whitefield</strong>, Mahindra Blossom offers <strong>2 BHK, 3 BHK, and 4 BHK luxury apartments</strong> crafted for modern families, professionals, and long-term investors. The project blends <strong>urban convenience with green living,</strong> creating a calm, secure, and future-ready residential environment.</p>
+                
+                <p>With excellent connectivity to <strong>ITPL, major tech parks, schools, hospitals, shopping hubs, and and fully operational metro station</strong>, Mahindra Blossom ensures everyday comfort while offering strong potential for <strong>property appreciation and rental demand.</strong></p>
+                
+                <p><em>Mahindra Blossom is not just a home — it's a lifestyle upgrade backed by the reliability of a trusted developer.</em></p>
+            </div>
+            
+            <div class="about-image"></div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section">
+        <h2 class="section-title">
+            Why Choose <span class="highlight">Mahindra Blossom</span>
+        </h2>
+        <p class="section-subtitle">EXCEPTIONAL LIVING EXPERIENCE</p>
+        <div class="blossom-divider" style="margin: 0 auto 3rem;"></div>
+        
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">📍</div>
+                <h3>PRIME AND WELL CONNECTED LOCATION</h3>
+                <p>Located at Hope Farm Junction, Whitefield, Mahindra Blossom places you minutes away from ITPL, tech parks, top schools, hospitals, malls, and the fully operational metro — ensuring effortless daily travel and high future value.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🏠</div>
+                <h3>HOMES DESIGNED FOR SPACE, LIGHT & COMFORT</h3>
+                <p>Choose from 2, 3 & 4 BHK premium apartments with smart, vastu compliant layouts, abundant natural light, and excellent ventilation — crafted for modern families, work-from-home needs, and everyday comfort.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🌿</div>
+                <h3>WAKE UP TO GREEN, CALM LIVING</h3>
+                <p>Surrounded by landscaped open spaces and greenery, Mahindra Blossom offers 4 acres of landscaped garden with bougainvillea canopies, aromatic and native plantations and butterfly park.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🏊</div>
+                <h3>RESORT-STYLE AMENITIES AT YOUR DOORSTEP</h3>
+                <p>Offering 97,000 sq. ft. of amenities and clubhouse spaces, including Bougainvillea canopies, half-Olympic size swimming pool, 25+ seater business center, cricket nets, 2 running tracks, 2 indoor badminton courts and much more.</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">♻️</div>
+                <h3>SUSTAINABLE LIVING</h3>
+                <p>Pre-certified IGBC Gold green homes with Net Zero Waste practices and energy-efficient design for lower consumption and sustainable living</p>
+            </div>
+            
+            <div class="feature-card">
+                <div class="feature-icon">🏆</div>
+                <h3>75+ YEARS OF MAHINDRA TRUST</h3>
+                <p>Developed by Mahindra Lifespaces, part of the Mahindra Group, this project offers peace of mind through quality construction, transparency, & a proven track record of timely delivery.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section">
+        <h2 class="section-title">
+            Unlock the Door to Affordable Luxury
+        </h2>
+        <p class="section-subtitle">EXPLORE APARTMENT OPTIONS AND PRICING DETAILS TAILORED TO YOUR NEEDS</p>
+        <div class="blossom-divider" style="margin: 0 auto 3rem;"></div>
+        
+        <div class="pricing-grid">
+            <div class="pricing-card sold-out">
+                <div class="sold-out-stamp">SOLD OUT</div>
+                <h3 class="bhk-label">2 BHK</h3>
+            </div>
+            
+            <div class="pricing-card">
+                <h3 class="bhk-label">3 BHK</h3>
+                <p class="area-info">1800-1850 sq.ft.</p>
+                <p class="price-info">₹2.18cr <span>Onwards</span></p>
+                <button class="get-quote-btn">Get Quote</button>
+            </div>
+            
+            <div class="pricing-card">
+                <h3 class="bhk-label">4 BHK</h3>
+                <p class="area-info">2200-2350 sq.ft.</p>
+                <p class="price-info">₹2.88cr <span>Onwards</span></p>
+                <button class="get-quote-btn">Get Quote</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="amenities-section">
+        <h2 class="section-title">
+            <span class="highlight">Amenities</span> for Every Age, Every Mood
+        </h2>
+        <p class="section-subtitle">PREMIUM AMENITIES THAT TRANSFORM YOUR HOME INTO A PRIVATE RETREAT.</p>
+        <div class="blossom-divider" style="margin: 0 auto 3rem;"></div>
+        
+        <div class="amenities-grid">
+            <div class="amenity-card">
+                <span class="amenity-title">Spacious Kitchen</span>
+            </div>
+            <div class="amenity-card">
+                <span class="amenity-title">Party Lawn</span>
+            </div>
+            <div class="amenity-card">
+                <span class="amenity-title">Gym</span>
+            </div>
+            <div class="amenity-card">
+                <span class="amenity-title">Cricket Nets</span>
+            </div>
+            <div class="amenity-card">
+                <span class="amenity-title">1/2 Olympic size pool</span>
+            </div>
+            <div class="amenity-card">
+                <span class="amenity-title">Landscaped Gardens</span>
+            </div>
+            <div class="amenity-card">
+                <span class="amenity-title">Ventilated Flats</span>
+            </div>
+            <div class="amenity-card">
+                <span class="amenity-title">Large Balcony</span>
+            </div>
+            <div class="amenity-card">
+                <span class="amenity-title">Jogging Track</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <h2 class="section-title">
+            A <span class="highlight">Glimpse</span> of Life at Mahindra Blossom
+        </h2>
+        <p class="section-subtitle">VIEW IMAGES OF HOMES, AMENITIES, AND THE SURROUNDING ENVIRONMENT.</p>
+        <div class="blossom-divider" style="margin: 0 auto 3rem;"></div>
+        
+        <div class="gallery-grid">
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+            <div class="gallery-item"></div>
+        </div>
+    </section>
+
+    <!-- Specifications Section -->
+    <section class="specs-section">
+        <h2 class="section-title">
+            <span class="highlight">Smart</span> Specifications
+        </h2>
+        <p class="section-subtitle">WHERE QUALITY MEETS FUNCTIONALITY</p>
+        <div class="blossom-divider" style="margin: 0 auto 3rem;"></div>
+        
+        <div class="specs-grid">
+            <div class="spec-card">
+                <div class="spec-image"></div>
+                <div class="spec-content">
+                    <h3>DOORS, WINDOWS & RAILINGS</h3>
+                    <ul class="spec-list">
+                        <li>uPVC windows. Balcony railing as per design.</li>
+                        <li>Powder coated main door frame and flush door shutter.</li>
+                        <li>Balcony and utility - uPVC door.</li>
+                        <li>Smart door locks.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="spec-card">
+                <div class="spec-image"></div>
+                <div class="spec-content">
+                    <h3>WALLS</h3>
+                    <ul class="spec-list">
+                        <li>Living, Dining, Bedrooms, Kitchen - Internal emulsion paint with Asian/Berger/equivalent.</li>
+                        <li>Parking level walls - external finish and enamel paint for MS grills and railings.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="spec-card">
+                <div class="spec-image"></div>
+                <div class="spec-content">
+                    <h3>CP & SANITARY FITTINGS</h3>
+                    <ul class="spec-list">
+                        <li>Chromium Plated fittings (Hindware/Jaquar/equivalent).</li>
+                        <li>Premium sanitary ware (Cera/Hindware/equivalent).</li>
+                        <li>Provision for geyser, washing machine, and dishwasher in utility.</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="spec-card">
+                <div class="spec-image"></div>
+                <div class="spec-content">
+                    <h3>FLOOR FINISHES</h3>
+                    <ul class="spec-list">
+                        <li>Large format Vitrified tiles in living & dining.</li>
+                        <li>Bedroom - Wooden flooring or vitrified tiles (owner's choice).</li>
+                        <li>Balcony and utility - uPVC door.</li>
+                        <li>Smart door locks.</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section class="location-section">
+        <h2 class="section-title">
+            A Perfect <span class="highlight">Location</span>
+        </h2>
+        <p class="section-subtitle">EVERYTHING YOU NEED, JUST MINUTES AWAY</p>
+        <div class="blossom-divider" style="margin: 0 auto 3rem;"></div>
+        
+        <div class="location-content">
+            <div>
+                <ul class="location-features">
+                    <li>Abutting Hopefarm Channasandra Metro Station</li>
+                    <li>Key terminals within 1.3km radius – Whitefield railway station and Hopefarm bus stop</li>
+                    <li>Major IT parks within 2.5km radius – ITPL, new Google office</li>
+                    <li>Social infrastructure within 3km – Schools, colleges, hospitals, etc.</li>
+                </ul>
+            </div>
+            
+            <div class="location-map">
+                📍 Interactive Location Map
+            </div>
+        </div>
+    </section>
+
+    <!-- Virtual Tour Section -->
+    <section class="virtual-tour-section">
+        <div class="virtual-tour-container">
+            <div class="play-button"></div>
+            <p class="tour-text">Take The Virtual Tour</p>
+        </div>
+    </section>
+
+    <!-- Floor Plans Section -->
+    <section class="floorplans-section">
+        <p class="section-title">
+           Project Area No:MNOP/GHHJ/JKKK/DFH
+        </p>
+        <p class="section-title">
+           Project Area No:HHI/GUHIJ/IJOK/
+        </p>
+        <hr style="color:white;"/>
+        <p class="section-subtitle">FIND YOUR PERFECT HOME LAYOUT</p>
+        <div class="blossom-divider" style="margin: 0 auto 3rem;"></div>
+        
+        
+        </div>
+    </section>
+
+    <!-- Fixed Bottom Bar -->
+    <div class="bottom-bar">
+        <a href="project/booking-form.html" style="text-decoration: none;">
+  <button class="bottom-btn">📅 Book a Site Visit</button>
+</a>
+        <a href="tel:+919901717339" class="bottom-btn">📞 +91 9901717339</a>
+        <button class="bottom-btn">📥 Download Brochure</button>
+    </div>
+
+    <!-- WhatsApp Float Button -->
+    <div class="whatsapp-float"></div>
+
+    <!-- Scroll to Top Button -->
+    <div class="scroll-top" id="scrollTop"></div>
+
+    <script>
+        // Scroll to Top Functionality
+        const scrollTopBtn = document.getElementById('scrollTop');
+        
+        window.addEventListener('scroll', () => {
+            if (window.pageYOffset > 300) {
+                scrollTopBtn.classList.add('visible');
+            } else {
+                scrollTopBtn.classList.remove('visible');
+            }
+        });
+        
+        scrollTopBtn.addEventListener('click', () => {
+            window.scrollTo({
+                top: 0,
+                behavior: 'smooth'
+            });
+        });
+
+        // Smooth scroll for all internal links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Add animation on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.opacity = '1';
+                    entry.target.style.transform = 'translateY(0)';
+                }
+            });
+        }, observerOptions);
+
+        // Observe all cards and sections
+        document.querySelectorAll('.feature-card, .pricing-card, .amenity-card, .gallery-item, .spec-card, .floorplan-card').forEach(el => {
+            el.style.opacity = '0';
+            el.style.transform = 'translateY(30px)';
+            el.style.transition = 'all 0.6s ease-out';
+            observer.observe(el);
+        });
+
+        // Click handlers for buttons
+        document.querySelectorAll('.get-quote-btn, .bottom-btn, .view-plan-btn').forEach(btn => {
+            if (!btn.href) {
+                btn.addEventListener('click', () => {
+                    alert('Thank you for your interest! Our team will contact you shortly.');
+                });
+            }
+        });
+
+        // WhatsApp button
+        document.querySelector('.whatsapp-float').addEventListener('click', () => {
+            window.open('https://wa.me/919901717339', '_blank');
+        });
+
+        // Play button for virtual tour
+        document.querySelector('.play-button').addEventListener('click', () => {
+            alert('Virtual tour will open here. Connect with actual video tour link.');
+        });
+    </script>
+</body>
+</html>
